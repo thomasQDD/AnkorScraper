@@ -1,0 +1,20 @@
+{
+  "name": "ankor-scraper",
+  "version": "1.0.0",
+  "description": "Scraper for Ankorstore Pokemon products",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node src/index.js"
+  },
+  "keywords": ["scraper", "ankorstore", "pokemon"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "puppeteer": "^22.0.0",
+    "discord.js": "^14.14.1",
+    "node-cron": "^3.0.3",
+    "dotenv": "^16.4.5"
+  }
+}
